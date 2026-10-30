@@ -1,0 +1,5062 @@
+[
+ {
+  "set": "r4_1",
+  "nn": "01",
+  "file": "01-ec55a6d1-c3dc-41ee-b888-ba2baf629c7f.zip",
+  "match": "ec55a6d1-c3dc-41ee-b888-ba2baf629c7f",
+  "map_sig": "2a559c48",
+  "map": "00ambush",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 649,
+  "gems_them": 1001,
+  "rounds": 1337,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 3287,
+  "gold_them": 6734,
+  "deaths_us": 0,
+  "deaths_them": 1,
+  "gems_lost_us": 0,
+  "gems_lost_them": 0,
+  "fuel_capped": 12,
+  "fuel_turns": 6694,
+  "first_emblem_us": [
+   [
+    "heart",
+    239
+   ],
+   [
+    "marcella",
+    null
+   ],
+   [
+    "ryth",
+    275
+   ],
+   [
+    "vendetta",
+    510
+   ],
+   [
+    "vesper",
+    901
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    323
+   ],
+   [
+    "ryth",
+    186
+   ],
+   [
+    "tavi",
+    466
+   ],
+   [
+    "vendetta",
+    325
+   ],
+   [
+    "vesper",
+    161
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     0,
+     246
+    ],
+    "gems": [
+     0,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     0,
+     672
+    ],
+    "gems": [
+     0,
+     0
+    ]
+   },
+   "300": {
+    "gold": [
+     440,
+     872
+    ],
+    "gems": [
+     51,
+     37
+    ]
+   },
+   "end": {
+    "gold": [
+     3287,
+     6734
+    ],
+    "gems": [
+     649,
+     1001
+    ]
+   }
+  },
+  "clr_gold_only_us": 1,
+  "clr_elk1_us": 1,
+  "clr_pack_us": 14,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 13,
+  "clr_elk1_them": 8,
+  "clr_pack_them": 18,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_1",
+  "nn": "02",
+  "file": "02-3163ac05-4251-4d03-8bc5-6dd2eb3ced3a.zip",
+  "match": "3163ac05-4251-4d03-8bc5-6dd2eb3ced3a",
+  "map_sig": "da80ca51",
+  "map": "00collision",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 123,
+  "gems_them": 1000,
+  "rounds": 952,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper"
+  ],
+  "draft_them": [
+   "Marcella",
+   "Vendetta",
+   "Tavi"
+  ],
+  "gold_us": 3657,
+  "gold_them": 6826,
+  "deaths_us": 10,
+  "deaths_them": 0,
+  "gems_lost_us": 105,
+  "gems_lost_them": 0,
+  "fuel_capped": 3,
+  "fuel_turns": 2866,
+  "first_emblem_us": [
+   [
+    "heart",
+    141
+   ],
+   [
+    "vendetta",
+    151
+   ],
+   [
+    "vesper",
+    288
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    152
+   ],
+   [
+    "tavi",
+    141
+   ],
+   [
+    "vendetta",
+    103
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     346,
+     296
+    ],
+    "gems": [
+     6,
+     18
+    ]
+   },
+   "200": {
+    "gold": [
+     650,
+     1052
+    ],
+    "gems": [
+     6,
+     36
+    ]
+   },
+   "300": {
+    "gold": [
+     1048,
+     1730
+    ],
+    "gems": [
+     21,
+     121
+    ]
+   },
+   "end": {
+    "gold": [
+     3657,
+     6826
+    ],
+    "gems": [
+     123,
+     1000
+    ]
+   }
+  },
+  "clr_gold_only_us": 9,
+  "clr_elk1_us": 7,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 17,
+  "clr_elk1_them": 14,
+  "clr_pack_them": 1,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_1",
+  "nn": "03",
+  "file": "03-47ffb02d-5f67-41e9-9e4f-ec986502e18f.zip",
+  "match": "47ffb02d-5f67-41e9-9e4f-ec986502e18f",
+  "map_sig": "46c4969f",
+  "map": "00contest",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 0,
+  "gems_them": 1000,
+  "rounds": 1399,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 5810,
+  "gold_them": 8712,
+  "deaths_us": 16,
+  "deaths_them": 10,
+  "gems_lost_us": 400,
+  "gems_lost_them": 0,
+  "fuel_capped": 5,
+  "fuel_turns": 7005,
+  "first_emblem_us": [
+   [
+    "heart",
+    282
+   ],
+   [
+    "marcella",
+    946
+   ],
+   [
+    "ryth",
+    586
+   ],
+   [
+    "vendetta",
+    118
+   ],
+   [
+    "vesper",
+    337
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    357
+   ],
+   [
+    "ryth",
+    94
+   ],
+   [
+    "tavi",
+    195
+   ],
+   [
+    "vendetta",
+    153
+   ],
+   [
+    "vesper",
+    163
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     346,
+     486
+    ],
+    "gems": [
+     0,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     714,
+     1095
+    ],
+    "gems": [
+     0,
+     0
+    ]
+   },
+   "300": {
+    "gold": [
+     887,
+     1463
+    ],
+    "gems": [
+     0,
+     0
+    ]
+   },
+   "end": {
+    "gold": [
+     5810,
+     8712
+    ],
+    "gems": [
+     0,
+     1000
+    ]
+   }
+  },
+  "clr_gold_only_us": 69,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 2,
+  "clr_gold_only_them": 61,
+  "clr_elk1_them": 0,
+  "clr_pack_them": 0,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 3
+ },
+ {
+  "set": "r4_1",
+  "nn": "04",
+  "file": "04-883ae847-c960-4855-bb90-f3b1ca1aac2c.zip",
+  "match": "883ae847-c960-4855-bb90-f3b1ca1aac2c",
+  "map_sig": "1e39e9b0",
+  "map": "00corners",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 398,
+  "gems_them": 1036,
+  "rounds": 819,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 4210,
+  "gold_them": 9174,
+  "deaths_us": 4,
+  "deaths_them": 1,
+  "gems_lost_us": 23,
+  "gems_lost_them": 0,
+  "fuel_capped": 5,
+  "fuel_turns": 4106,
+  "first_emblem_us": [
+   [
+    "heart",
+    299
+   ],
+   [
+    "marcella",
+    195
+   ],
+   [
+    "ryth",
+    172
+   ],
+   [
+    "vendetta",
+    322
+   ],
+   [
+    "vesper",
+    371
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    132
+   ],
+   [
+    "ryth",
+    206
+   ],
+   [
+    "tavi",
+    216
+   ],
+   [
+    "vendetta",
+    208
+   ],
+   [
+    "vesper",
+    195
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     300,
+     409
+    ],
+    "gems": [
+     0,
+     26
+    ]
+   },
+   "200": {
+    "gold": [
+     560,
+     1110
+    ],
+    "gems": [
+     0,
+     78
+    ]
+   },
+   "300": {
+    "gold": [
+     1033,
+     1971
+    ],
+    "gems": [
+     37,
+     130
+    ]
+   },
+   "end": {
+    "gold": [
+     4210,
+     9174
+    ],
+    "gems": [
+     398,
+     1036
+    ]
+   }
+  },
+  "clr_gold_only_us": 3,
+  "clr_elk1_us": 20,
+  "clr_pack_us": 1,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 15,
+  "clr_elk1_them": 35,
+  "clr_pack_them": 6,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_1",
+  "nn": "05",
+  "file": "05-7dd08df8-98aa-4e64-a138-69f08dc14b7b.zip",
+  "match": "7dd08df8-98aa-4e64-a138-69f08dc14b7b",
+  "map_sig": "6723af7c",
+  "map": "00eight",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 207,
+  "gems_them": 1006,
+  "rounds": 1070,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 2895,
+  "gold_them": 6669,
+  "deaths_us": 8,
+  "deaths_them": 4,
+  "gems_lost_us": 129,
+  "gems_lost_them": 0,
+  "fuel_capped": 5,
+  "fuel_turns": 5358,
+  "first_emblem_us": [
+   [
+    "heart",
+    578
+   ],
+   [
+    "marcella",
+    360
+   ],
+   [
+    "ryth",
+    99
+   ],
+   [
+    "vendetta",
+    229
+   ],
+   [
+    "vesper",
+    512
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    169
+   ],
+   [
+    "ryth",
+    182
+   ],
+   [
+    "tavi",
+    84
+   ],
+   [
+    "vendetta",
+    279
+   ],
+   [
+    "vesper",
+    536
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     240,
+     176
+    ],
+    "gems": [
+     11,
+     48
+    ]
+   },
+   "200": {
+    "gold": [
+     320,
+     623
+    ],
+    "gems": [
+     22,
+     112
+    ]
+   },
+   "300": {
+    "gold": [
+     514,
+     841
+    ],
+    "gems": [
+     137,
+     139
+    ]
+   },
+   "end": {
+    "gold": [
+     2895,
+     6669
+    ],
+    "gems": [
+     207,
+     1006
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 7,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 0,
+  "clr_elk1_them": 0,
+  "clr_pack_them": 16,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_2",
+  "nn": "01",
+  "file": "01-14203931-3616-4ee4-85a6-58f8b73bad8e.zip",
+  "match": "14203931-3616-4ee4-85a6-58f8b73bad8e",
+  "map_sig": "75fb531c",
+  "map": "00elkring",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 561,
+  "gems_them": 1012,
+  "rounds": 893,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 3780,
+  "gold_them": 7559,
+  "deaths_us": 12,
+  "deaths_them": 1,
+  "gems_lost_us": 44,
+  "gems_lost_them": 44,
+  "fuel_capped": 5,
+  "fuel_turns": 4478,
+  "first_emblem_us": [
+   [
+    "heart",
+    323
+   ],
+   [
+    "marcella",
+    475
+   ],
+   [
+    "ryth",
+    142
+   ],
+   [
+    "vendetta",
+    109
+   ],
+   [
+    "vesper",
+    424
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    175
+   ],
+   [
+    "ryth",
+    46
+   ],
+   [
+    "tavi",
+    873
+   ],
+   [
+    "vendetta",
+    88
+   ],
+   [
+    "vesper",
+    399
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     474,
+     440
+    ],
+    "gems": [
+     44,
+     22
+    ]
+   },
+   "200": {
+    "gold": [
+     958,
+     912
+    ],
+    "gems": [
+     176,
+     44
+    ]
+   },
+   "300": {
+    "gold": [
+     1214,
+     2016
+    ],
+    "gems": [
+     198,
+     154
+    ]
+   },
+   "end": {
+    "gold": [
+     3780,
+     7559
+    ],
+    "gems": [
+     561,
+     1012
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 27,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 0,
+  "clr_elk1_them": 49,
+  "clr_pack_them": 0,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_2",
+  "nn": "02",
+  "file": "02-04932352-0c5b-45fb-93f8-23f05688fee0.zip",
+  "match": "04932352-0c5b-45fb-93f8-23f05688fee0",
+  "map_sig": "f61efc7b",
+  "map": "00expanse",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 796,
+  "gems_them": 1020,
+  "rounds": 1035,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 5194,
+  "gold_them": 8290,
+  "deaths_us": 1,
+  "deaths_them": 0,
+  "gems_lost_us": 0,
+  "gems_lost_them": 0,
+  "fuel_capped": 5,
+  "fuel_turns": 5188,
+  "first_emblem_us": [
+   [
+    "heart",
+    290
+   ],
+   [
+    "marcella",
+    478
+   ],
+   [
+    "ryth",
+    404
+   ],
+   [
+    "vendetta",
+    164
+   ],
+   [
+    "vesper",
+    405
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    126
+   ],
+   [
+    "ryth",
+    143
+   ],
+   [
+    "tavi",
+    241
+   ],
+   [
+    "vendetta",
+    153
+   ],
+   [
+    "vesper",
+    276
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     200,
+     390
+    ],
+    "gems": [
+     15,
+     38
+    ]
+   },
+   "200": {
+    "gold": [
+     448,
+     1069
+    ],
+    "gems": [
+     27,
+     101
+    ]
+   },
+   "300": {
+    "gold": [
+     822,
+     1676
+    ],
+    "gems": [
+     57,
+     165
+    ]
+   },
+   "end": {
+    "gold": [
+     5194,
+     8290
+    ],
+    "gems": [
+     796,
+     1020
+    ]
+   }
+  },
+  "clr_gold_only_us": 2,
+  "clr_elk1_us": 1,
+  "clr_pack_us": 13,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 24,
+  "clr_elk1_them": 13,
+  "clr_pack_them": 13,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_2",
+  "nn": "03",
+  "file": "03-0db78721-07a8-465f-9c07-380babce4ec2.zip",
+  "match": "0db78721-07a8-465f-9c07-380babce4ec2",
+  "map_sig": "b7f468e6",
+  "map": "",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 67,
+  "gems_them": 1000,
+  "rounds": 549,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 224,
+  "gold_them": 2808,
+  "deaths_us": 11,
+  "deaths_them": 2,
+  "gems_lost_us": 89,
+  "gems_lost_them": 0,
+  "fuel_capped": 5,
+  "fuel_turns": 2758,
+  "first_emblem_us": [
+   [
+    "heart",
+    null
+   ],
+   [
+    "marcella",
+    null
+   ],
+   [
+    "ryth",
+    null
+   ],
+   [
+    "vendetta",
+    null
+   ],
+   [
+    "vesper",
+    null
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    311
+   ],
+   [
+    "ryth",
+    199
+   ],
+   [
+    "tavi",
+    166
+   ],
+   [
+    "vendetta",
+    52
+   ],
+   [
+    "vesper",
+    174
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     40,
+     380
+    ],
+    "gems": [
+     0,
+     85
+    ]
+   },
+   "200": {
+    "gold": [
+     116,
+     926
+    ],
+    "gems": [
+     18,
+     316
+    ]
+   },
+   "300": {
+    "gold": [
+     156,
+     1518
+    ],
+    "gems": [
+     39,
+     494
+    ]
+   },
+   "end": {
+    "gold": [
+     224,
+     2808
+    ],
+    "gems": [
+     67,
+     1000
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 0,
+  "clr_elk1_them": 13,
+  "clr_pack_them": 0,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_2",
+  "nn": "04",
+  "file": "04-83c33bbf-1975-4811-b144-114223c64137.zip",
+  "match": "83c33bbf-1975-4811-b144-114223c64137",
+  "map_sig": "80e37799",
+  "map": "00fragment",
+  "our_side": "A",
+  "result": "win",
+  "gems_us": 1025,
+  "gems_them": 185,
+  "rounds": 1842,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper"
+  ],
+  "draft_them": [
+   "Marcella",
+   "Vendetta",
+   "Tavi"
+  ],
+  "gold_us": 12158,
+  "gold_them": 2801,
+  "deaths_us": 4,
+  "deaths_them": 27,
+  "gems_lost_us": 21,
+  "gems_lost_them": 156,
+  "fuel_capped": 3,
+  "fuel_turns": 5534,
+  "first_emblem_us": [
+   [
+    "heart",
+    73
+   ],
+   [
+    "vendetta",
+    77
+   ],
+   [
+    "vesper",
+    282
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    155
+   ],
+   [
+    "tavi",
+    347
+   ],
+   [
+    "vendetta",
+    270
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     442,
+     0
+    ],
+    "gems": [
+     30,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     886,
+     270
+    ],
+    "gems": [
+     68,
+     8
+    ]
+   },
+   "300": {
+    "gold": [
+     1242,
+     520
+    ],
+    "gems": [
+     94,
+     8
+    ]
+   },
+   "end": {
+    "gold": [
+     12158,
+     2801
+    ],
+    "gems": [
+     1025,
+     185
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 26,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 0,
+  "clr_elk1_them": 9,
+  "clr_pack_them": 0,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_2",
+  "nn": "05",
+  "file": "05-2011f64f-acbb-4591-b139-7bd46e88a2c0.zip",
+  "match": "2011f64f-acbb-4591-b139-7bd46e88a2c0",
+  "map_sig": "c341f7bb",
+  "map": "",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 57,
+  "gems_them": 1058,
+  "rounds": 833,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth"
+  ],
+  "draft_them": [
+   "Heart",
+   "Vesper",
+   "Marcella",
+   "Ryth"
+  ],
+  "gold_us": 599,
+  "gold_them": 3342,
+  "deaths_us": 12,
+  "deaths_them": 0,
+  "gems_lost_us": 185,
+  "gems_lost_them": 0,
+  "fuel_capped": 4,
+  "fuel_turns": 3341,
+  "first_emblem_us": [
+   [
+    "heart",
+    491
+   ],
+   [
+    "ryth",
+    306
+   ],
+   [
+    "vendetta",
+    null
+   ],
+   [
+    "vesper",
+    null
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "heart",
+    237
+   ],
+   [
+    "marcella",
+    200
+   ],
+   [
+    "ryth",
+    349
+   ],
+   [
+    "vesper",
+    131
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     80,
+     368
+    ],
+    "gems": [
+     0,
+     11
+    ]
+   },
+   "200": {
+    "gold": [
+     220,
+     542
+    ],
+    "gems": [
+     0,
+     18
+    ]
+   },
+   "300": {
+    "gold": [
+     300,
+     988
+    ],
+    "gems": [
+     0,
+     107
+    ]
+   },
+   "end": {
+    "gold": [
+     599,
+     3342
+    ],
+    "gems": [
+     57,
+     1058
+    ]
+   }
+  },
+  "clr_gold_only_us": 4,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 1,
+  "clr_elk1_them": 6,
+  "clr_pack_them": 0,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_3",
+  "nn": "01",
+  "file": "01-c3c3fec5-ac11-4795-82fd-e3285028c883.zip",
+  "match": "c3c3fec5-ac11-4795-82fd-e3285028c883",
+  "map_sig": "4357d029",
+  "map": "",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 446,
+  "gems_them": 1028,
+  "rounds": 1073,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 2654,
+  "gold_them": 5406,
+  "deaths_us": 11,
+  "deaths_them": 1,
+  "gems_lost_us": 54,
+  "gems_lost_them": 0,
+  "fuel_capped": 7,
+  "fuel_turns": 5376,
+  "first_emblem_us": [
+   [
+    "heart",
+    442
+   ],
+   [
+    "marcella",
+    704
+   ],
+   [
+    "ryth",
+    193
+   ],
+   [
+    "vendetta",
+    288
+   ],
+   [
+    "vesper",
+    473
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    245
+   ],
+   [
+    "ryth",
+    103
+   ],
+   [
+    "tavi",
+    966
+   ],
+   [
+    "vendetta",
+    236
+   ],
+   [
+    "vesper",
+    388
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     80,
+     240
+    ],
+    "gems": [
+     15,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     459,
+     470
+    ],
+    "gems": [
+     110,
+     0
+    ]
+   },
+   "300": {
+    "gold": [
+     619,
+     1014
+    ],
+    "gems": [
+     125,
+     0
+    ]
+   },
+   "end": {
+    "gold": [
+     2654,
+     5406
+    ],
+    "gems": [
+     446,
+     1028
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 4,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 5,
+  "clr_elk1_them": 5,
+  "clr_pack_them": 7,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_3",
+  "nn": "02",
+  "file": "02-a0188dd6-198e-4378-8d77-38204d48dcd3.zip",
+  "match": "a0188dd6-198e-4378-8d77-38204d48dcd3",
+  "map_sig": "4cc8546e",
+  "map": "00interlock",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 506,
+  "gems_them": 1003,
+  "rounds": 1391,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth"
+  ],
+  "draft_them": [
+   "Heart",
+   "Vesper",
+   "Marcella",
+   "Ryth"
+  ],
+  "gold_us": 4256,
+  "gold_them": 7980,
+  "deaths_us": 8,
+  "deaths_them": 4,
+  "gems_lost_us": 27,
+  "gems_lost_them": 12,
+  "fuel_capped": 4,
+  "fuel_turns": 5576,
+  "first_emblem_us": [
+   [
+    "heart",
+    334
+   ],
+   [
+    "ryth",
+    365
+   ],
+   [
+    "vendetta",
+    170
+   ],
+   [
+    "vesper",
+    711
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "heart",
+    223
+   ],
+   [
+    "marcella",
+    135
+   ],
+   [
+    "ryth",
+    216
+   ],
+   [
+    "vesper",
+    185
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     233,
+     341
+    ],
+    "gems": [
+     11,
+     11
+    ]
+   },
+   "200": {
+    "gold": [
+     473,
+     674
+    ],
+    "gems": [
+     30,
+     22
+    ]
+   },
+   "300": {
+    "gold": [
+     626,
+     1149
+    ],
+    "gems": [
+     68,
+     22
+    ]
+   },
+   "end": {
+    "gold": [
+     4256,
+     7980
+    ],
+    "gems": [
+     506,
+     1003
+    ]
+   }
+  },
+  "clr_gold_only_us": 1,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 5,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 26,
+  "clr_elk1_them": 0,
+  "clr_pack_them": 23,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_3",
+  "nn": "03",
+  "file": "03-2c3d134c-e4c6-402a-bf60-941e1724fb15.zip",
+  "match": "2c3d134c-e4c6-402a-bf60-941e1724fb15",
+  "map_sig": "03f6226f",
+  "map": "00lanes",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 613,
+  "gems_them": 1001,
+  "rounds": 1022,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 4413,
+  "gold_them": 6361,
+  "deaths_us": 6,
+  "deaths_them": 0,
+  "gems_lost_us": 22,
+  "gems_lost_them": 0,
+  "fuel_capped": 46,
+  "fuel_turns": 5122,
+  "first_emblem_us": [
+   [
+    "heart",
+    421
+   ],
+   [
+    "marcella",
+    334
+   ],
+   [
+    "ryth",
+    194
+   ],
+   [
+    "vendetta",
+    104
+   ],
+   [
+    "vesper",
+    605
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    202
+   ],
+   [
+    "ryth",
+    350
+   ],
+   [
+    "tavi",
+    169
+   ],
+   [
+    "vendetta",
+    118
+   ],
+   [
+    "vesper",
+    326
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     390,
+     152
+    ],
+    "gems": [
+     33,
+     33
+    ]
+   },
+   "200": {
+    "gold": [
+     712,
+     783
+    ],
+    "gems": [
+     126,
+     71
+    ]
+   },
+   "300": {
+    "gold": [
+     856,
+     1294
+    ],
+    "gems": [
+     159,
+     153
+    ]
+   },
+   "end": {
+    "gold": [
+     4413,
+     6361
+    ],
+    "gems": [
+     613,
+     1001
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 9,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 4,
+  "clr_elk1_them": 26,
+  "clr_pack_them": 0,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_3",
+  "nn": "04",
+  "file": "04-871494a6-c4dc-47b5-a1f4-d7c93c6fc891.zip",
+  "match": "871494a6-c4dc-47b5-a1f4-d7c93c6fc891",
+  "map_sig": "e7eb756c",
+  "map": "",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 154,
+  "gems_them": 1002,
+  "rounds": 676,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 503,
+  "gold_them": 2774,
+  "deaths_us": 22,
+  "deaths_them": 10,
+  "gems_lost_us": 35,
+  "gems_lost_them": 77,
+  "fuel_capped": 6,
+  "fuel_turns": 3390,
+  "first_emblem_us": [
+   [
+    "heart",
+    474
+   ],
+   [
+    "marcella",
+    482
+   ],
+   [
+    "ryth",
+    null
+   ],
+   [
+    "vendetta",
+    null
+   ],
+   [
+    "vesper",
+    null
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    500
+   ],
+   [
+    "ryth",
+    276
+   ],
+   [
+    "tavi",
+    573
+   ],
+   [
+    "vendetta",
+    152
+   ],
+   [
+    "vesper",
+    256
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     0,
+     100
+    ],
+    "gems": [
+     63,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     0,
+     653
+    ],
+    "gems": [
+     105,
+     168
+    ]
+   },
+   "300": {
+    "gold": [
+     233,
+     1152
+    ],
+    "gems": [
+     105,
+     231
+    ]
+   },
+   "end": {
+    "gold": [
+     503,
+     2774
+    ],
+    "gems": [
+     154,
+     1002
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 0,
+  "clr_elk1_them": 1,
+  "clr_pack_them": 0,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_3",
+  "nn": "05",
+  "file": "05-8fc81f16-d904-4d47-93a8-accdbbc089be.zip",
+  "match": "8fc81f16-d904-4d47-93a8-accdbbc089be",
+  "map_sig": "1e78f2e8",
+  "map": "00monolith",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 719,
+  "gems_them": 1009,
+  "rounds": 1179,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 7087,
+  "gold_them": 10605,
+  "deaths_us": 10,
+  "deaths_them": 1,
+  "gems_lost_us": 8,
+  "gems_lost_them": 0,
+  "fuel_capped": 5,
+  "fuel_turns": 5904,
+  "first_emblem_us": [
+   [
+    "heart",
+    220
+   ],
+   [
+    "marcella",
+    42
+   ],
+   [
+    "ryth",
+    211
+   ],
+   [
+    "vendetta",
+    280
+   ],
+   [
+    "vesper",
+    189
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    204
+   ],
+   [
+    "ryth",
+    94
+   ],
+   [
+    "tavi",
+    234
+   ],
+   [
+    "vendetta",
+    206
+   ],
+   [
+    "vesper",
+    219
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     584,
+     350
+    ],
+    "gems": [
+     45,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     1070,
+     1061
+    ],
+    "gems": [
+     53,
+     85
+    ]
+   },
+   "300": {
+    "gold": [
+     1529,
+     1674
+    ],
+    "gems": [
+     113,
+     111
+    ]
+   },
+   "end": {
+    "gold": [
+     7087,
+     10605
+    ],
+    "gems": [
+     719,
+     1009
+    ]
+   }
+  },
+  "clr_gold_only_us": 1,
+  "clr_elk1_us": 10,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 25,
+  "clr_elk1_them": 15,
+  "clr_pack_them": 0,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_4",
+  "nn": "01",
+  "file": "01-1eb25f1e-f61b-436e-ac8e-8f128360fdc8.zip",
+  "match": "1eb25f1e-f61b-436e-ac8e-8f128360fdc8",
+  "map_sig": "7e47016a",
+  "map": "00packs",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 164,
+  "gems_them": 1026,
+  "rounds": 861,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper"
+  ],
+  "draft_them": [
+   "Marcella",
+   "Vendetta",
+   "Tavi"
+  ],
+  "gold_us": 2472,
+  "gold_them": 7848,
+  "deaths_us": 5,
+  "deaths_them": 0,
+  "gems_lost_us": 0,
+  "gems_lost_them": 0,
+  "fuel_capped": 3,
+  "fuel_turns": 2592,
+  "first_emblem_us": [
+   [
+    "heart",
+    52
+   ],
+   [
+    "vendetta",
+    235
+   ],
+   [
+    "vesper",
+    null
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    41
+   ],
+   [
+    "tavi",
+    515
+   ],
+   [
+    "vendetta",
+    123
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     240,
+     548
+    ],
+    "gems": [
+     16,
+     92
+    ]
+   },
+   "200": {
+    "gold": [
+     648,
+     960
+    ],
+    "gems": [
+     40,
+     176
+    ]
+   },
+   "300": {
+    "gold": [
+     912,
+     1752
+    ],
+    "gems": [
+     56,
+     256
+    ]
+   },
+   "end": {
+    "gold": [
+     2472,
+     7848
+    ],
+    "gems": [
+     164,
+     1026
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 0,
+  "clr_elk1_them": 0,
+  "clr_pack_them": 9,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_4",
+  "nn": "02",
+  "file": "02-b5b31559-6151-49cf-856f-6b8a4d48b5f2.zip",
+  "match": "b5b31559-6151-49cf-856f-6b8a4d48b5f2",
+  "map_sig": "422fb155",
+  "map": "00pilgrimage",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 685,
+  "gems_them": 1064,
+  "rounds": 1874,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 7240,
+  "gold_them": 10978,
+  "deaths_us": 10,
+  "deaths_them": 5,
+  "gems_lost_us": 0,
+  "gems_lost_them": 0,
+  "fuel_capped": 5,
+  "fuel_turns": 9381,
+  "first_emblem_us": [
+   [
+    "heart",
+    61
+   ],
+   [
+    "marcella",
+    340
+   ],
+   [
+    "ryth",
+    391
+   ],
+   [
+    "vendetta",
+    141
+   ],
+   [
+    "vesper",
+    424
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    203
+   ],
+   [
+    "ryth",
+    64
+   ],
+   [
+    "tavi",
+    225
+   ],
+   [
+    "vendetta",
+    172
+   ],
+   [
+    "vesper",
+    326
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     280,
+     338
+    ],
+    "gems": [
+     0,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     440,
+     918
+    ],
+    "gems": [
+     30,
+     0
+    ]
+   },
+   "300": {
+    "gold": [
+     757,
+     1454
+    ],
+    "gems": [
+     45,
+     45
+    ]
+   },
+   "end": {
+    "gold": [
+     7240,
+     10978
+    ],
+    "gems": [
+     685,
+     1064
+    ]
+   }
+  },
+  "clr_gold_only_us": 15,
+  "clr_elk1_us": 1,
+  "clr_pack_us": 5,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 63,
+  "clr_elk1_them": 0,
+  "clr_pack_them": 7,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_4",
+  "nn": "03",
+  "file": "03-47074e93-0587-484d-bcef-af264e7244d0.zip",
+  "match": "47074e93-0587-484d-bcef-af264e7244d0",
+  "map_sig": "9d76821a",
+  "map": "00reverse-spiral",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 326,
+  "gems_them": 393,
+  "rounds": 2000,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth"
+  ],
+  "draft_them": [
+   "Heart",
+   "Vesper",
+   "Marcella",
+   "Ryth"
+  ],
+  "gold_us": 1378,
+  "gold_them": 5815,
+  "deaths_us": 31,
+  "deaths_them": 10,
+  "gems_lost_us": 129,
+  "gems_lost_them": 136,
+  "fuel_capped": 5,
+  "fuel_turns": 8012,
+  "first_emblem_us": [
+   [
+    "heart",
+    249
+   ],
+   [
+    "ryth",
+    864
+   ],
+   [
+    "vendetta",
+    929
+   ],
+   [
+    "vesper",
+    1529
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "heart",
+    180
+   ],
+   [
+    "marcella",
+    313
+   ],
+   [
+    "ryth",
+    464
+   ],
+   [
+    "vesper",
+    481
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     100,
+     213
+    ],
+    "gems": [
+     7,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     333,
+     413
+    ],
+    "gems": [
+     56,
+     36
+    ]
+   },
+   "300": {
+    "gold": [
+     433,
+     733
+    ],
+    "gems": [
+     56,
+     36
+    ]
+   },
+   "end": {
+    "gold": [
+     1378,
+     5815
+    ],
+    "gems": [
+     326,
+     393
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 2,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 0,
+  "clr_elk1_them": 0,
+  "clr_pack_them": 2,
+  "clr_golem_them": 2,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_4",
+  "nn": "04",
+  "file": "04-e954f1d3-3176-4323-8a75-6564177f3bac.zip",
+  "match": "e954f1d3-3176-4323-8a75-6564177f3bac",
+  "map_sig": "f68b0dc6",
+  "map": "00quadrants",
+  "our_side": "A",
+  "result": "loss",
+  "gems_us": 706,
+  "gems_them": 1038,
+  "rounds": 534,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 1976,
+  "gold_them": 2698,
+  "deaths_us": 1,
+  "deaths_them": 1,
+  "gems_lost_us": 8,
+  "gems_lost_them": 0,
+  "fuel_capped": 5,
+  "fuel_turns": 2678,
+  "first_emblem_us": [
+   [
+    "heart",
+    135
+   ],
+   [
+    "marcella",
+    388
+   ],
+   [
+    "ryth",
+    315
+   ],
+   [
+    "vendetta",
+    264
+   ],
+   [
+    "vesper",
+    252
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    154
+   ],
+   [
+    "ryth",
+    316
+   ],
+   [
+    "tavi",
+    415
+   ],
+   [
+    "vendetta",
+    501
+   ],
+   [
+    "vesper",
+    216
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     220,
+     242
+    ],
+    "gems": [
+     97,
+     36
+    ]
+   },
+   "200": {
+    "gold": [
+     493,
+     515
+    ],
+    "gems": [
+     141,
+     222
+    ]
+   },
+   "300": {
+    "gold": [
+     868,
+     1076
+    ],
+    "gems": [
+     358,
+     378
+    ]
+   },
+   "end": {
+    "gold": [
+     1976,
+     2698
+    ],
+    "gems": [
+     706,
+     1038
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 9,
+  "clr_pack_us": 0,
+  "clr_golem_us": 2,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 0,
+  "clr_elk1_them": 7,
+  "clr_pack_them": 0,
+  "clr_golem_them": 3,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_4",
+  "nn": "05",
+  "file": "05-51f217eb-a23e-4456-b039-b1f1ab97327b.zip",
+  "match": "51f217eb-a23e-4456-b039-b1f1ab97327b",
+  "map_sig": "758c4bf9",
+  "map": "",
+  "our_side": "A",
+  "result": "win",
+  "gems_us": 1165,
+  "gems_them": 624,
+  "rounds": 1250,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 4952,
+  "gold_them": 3945,
+  "deaths_us": 0,
+  "deaths_them": 6,
+  "gems_lost_us": 0,
+  "gems_lost_them": 407,
+  "fuel_capped": 16,
+  "fuel_turns": 6261,
+  "first_emblem_us": [
+   [
+    "heart",
+    359
+   ],
+   [
+    "marcella",
+    718
+   ],
+   [
+    "ryth",
+    180
+   ],
+   [
+    "vendetta",
+    null
+   ],
+   [
+    "vesper",
+    344
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    1126
+   ],
+   [
+    "ryth",
+    216
+   ],
+   [
+    "tavi",
+    998
+   ],
+   [
+    "vendetta",
+    282
+   ],
+   [
+    "vesper",
+    262
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     229,
+     216
+    ],
+    "gems": [
+     0,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     439,
+     379
+    ],
+    "gems": [
+     0,
+     0
+    ]
+   },
+   "300": {
+    "gold": [
+     481,
+     862
+    ],
+    "gems": [
+     64,
+     0
+    ]
+   },
+   "end": {
+    "gold": [
+     4952,
+     3945
+    ],
+    "gems": [
+     1165,
+     624
+    ]
+   }
+  },
+  "clr_gold_only_us": 8,
+  "clr_elk1_us": 13,
+  "clr_pack_us": 0,
+  "clr_golem_us": 1,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 6,
+  "clr_elk1_them": 21,
+  "clr_pack_them": 0,
+  "clr_golem_them": 6,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_5",
+  "nn": "01",
+  "file": "01-3b6350f8-ed73-46f7-b994-56ee187c9f9a.zip",
+  "match": "3b6350f8-ed73-46f7-b994-56ee187c9f9a",
+  "map_sig": "2a559c48",
+  "map": "00ambush",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 649,
+  "gems_them": 1028,
+  "rounds": 1319,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 3642,
+  "gold_them": 7237,
+  "deaths_us": 3,
+  "deaths_them": 1,
+  "gems_lost_us": 0,
+  "gems_lost_them": 0,
+  "fuel_capped": 9,
+  "fuel_turns": 6605,
+  "first_emblem_us": [
+   [
+    "heart",
+    184
+   ],
+   [
+    "marcella",
+    593
+   ],
+   [
+    "ryth",
+    null
+   ],
+   [
+    "vendetta",
+    544
+   ],
+   [
+    "vesper",
+    846
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    696
+   ],
+   [
+    "ryth",
+    274
+   ],
+   [
+    "tavi",
+    319
+   ],
+   [
+    "vendetta",
+    193
+   ],
+   [
+    "vesper",
+    154
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     0,
+     246
+    ],
+    "gems": [
+     0,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     240,
+     672
+    ],
+    "gems": [
+     51,
+     0
+    ]
+   },
+   "300": {
+    "gold": [
+     480,
+     1207
+    ],
+    "gems": [
+     88,
+     0
+    ]
+   },
+   "end": {
+    "gold": [
+     3642,
+     7237
+    ],
+    "gems": [
+     649,
+     1028
+    ]
+   }
+  },
+  "clr_gold_only_us": 2,
+  "clr_elk1_us": 1,
+  "clr_pack_us": 14,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 18,
+  "clr_elk1_them": 8,
+  "clr_pack_them": 18,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_5",
+  "nn": "02",
+  "file": "02-6e779735-0c33-4071-8afc-246452a93dc8.zip",
+  "match": "6e779735-0c33-4071-8afc-246452a93dc8",
+  "map_sig": "da80ca51",
+  "map": "00collision",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 312,
+  "gems_them": 1012,
+  "rounds": 1253,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper"
+  ],
+  "draft_them": [
+   "Marcella",
+   "Vendetta",
+   "Tavi"
+  ],
+  "gold_us": 4463,
+  "gold_them": 6896,
+  "deaths_us": 9,
+  "deaths_them": 2,
+  "gems_lost_us": 24,
+  "gems_lost_them": 15,
+  "fuel_capped": 3,
+  "fuel_turns": 3769,
+  "first_emblem_us": [
+   [
+    "heart",
+    250
+   ],
+   [
+    "vendetta",
+    147
+   ],
+   [
+    "vesper",
+    297
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    179
+   ],
+   [
+    "tavi",
+    319
+   ],
+   [
+    "vendetta",
+    104
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     319,
+     296
+    ],
+    "gems": [
+     0,
+     18
+    ]
+   },
+   "200": {
+    "gold": [
+     499,
+     574
+    ],
+    "gems": [
+     8,
+     51
+    ]
+   },
+   "300": {
+    "gold": [
+     926,
+     950
+    ],
+    "gems": [
+     27,
+     73
+    ]
+   },
+   "end": {
+    "gold": [
+     4463,
+     6896
+    ],
+    "gems": [
+     312,
+     1012
+    ]
+   }
+  },
+  "clr_gold_only_us": 12,
+  "clr_elk1_us": 4,
+  "clr_pack_us": 1,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 18,
+  "clr_elk1_them": 13,
+  "clr_pack_them": 2,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_5",
+  "nn": "03",
+  "file": "03-8960b728-62ce-4eb8-825a-2d7811073df8.zip",
+  "match": "8960b728-62ce-4eb8-825a-2d7811073df8",
+  "map_sig": "46c4969f",
+  "map": "00contest",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 0,
+  "gems_them": 1000,
+  "rounds": 1753,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 5537,
+  "gold_them": 18657,
+  "deaths_us": 55,
+  "deaths_them": 6,
+  "gems_lost_us": 0,
+  "gems_lost_them": 0,
+  "fuel_capped": 5,
+  "fuel_turns": 8777,
+  "first_emblem_us": [
+   [
+    "heart",
+    123
+   ],
+   [
+    "marcella",
+    1541
+   ],
+   [
+    "ryth",
+    1677
+   ],
+   [
+    "vendetta",
+    140
+   ],
+   [
+    "vesper",
+    202
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    75
+   ],
+   [
+    "ryth",
+    94
+   ],
+   [
+    "tavi",
+    134
+   ],
+   [
+    "vendetta",
+    102
+   ],
+   [
+    "vesper",
+    299
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     280,
+     628
+    ],
+    "gems": [
+     0,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     599,
+     1690
+    ],
+    "gems": [
+     0,
+     0
+    ]
+   },
+   "300": {
+    "gold": [
+     647,
+     2807
+    ],
+    "gems": [
+     0,
+     0
+    ]
+   },
+   "end": {
+    "gold": [
+     5537,
+     18657
+    ],
+    "gems": [
+     0,
+     1000
+    ]
+   }
+  },
+  "clr_gold_only_us": 90,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 1,
+  "clr_gold_only_them": 98,
+  "clr_elk1_them": 0,
+  "clr_pack_them": 0,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 5
+ },
+ {
+  "set": "r4_5",
+  "nn": "04",
+  "file": "04-67e5f2e0-ffb7-4b12-a342-7bff3a936448.zip",
+  "match": "67e5f2e0-ffb7-4b12-a342-7bff3a936448",
+  "map_sig": "1e39e9b0",
+  "map": "00corners",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 252,
+  "gems_them": 1020,
+  "rounds": 754,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 2723,
+  "gold_them": 8031,
+  "deaths_us": 8,
+  "deaths_them": 0,
+  "gems_lost_us": 52,
+  "gems_lost_them": 0,
+  "fuel_capped": 5,
+  "fuel_turns": 3780,
+  "first_emblem_us": [
+   [
+    "heart",
+    43
+   ],
+   [
+    "marcella",
+    68
+   ],
+   [
+    "ryth",
+    291
+   ],
+   [
+    "vendetta",
+    180
+   ],
+   [
+    "vesper",
+    700
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    164
+   ],
+   [
+    "ryth",
+    117
+   ],
+   [
+    "tavi",
+    125
+   ],
+   [
+    "vendetta",
+    84
+   ],
+   [
+    "vesper",
+    161
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     376,
+     649
+    ],
+    "gems": [
+     22,
+     15
+    ]
+   },
+   "200": {
+    "gold": [
+     645,
+     1131
+    ],
+    "gems": [
+     41,
+     85
+    ]
+   },
+   "300": {
+    "gold": [
+     843,
+     2320
+    ],
+    "gems": [
+     60,
+     161
+    ]
+   },
+   "end": {
+    "gold": [
+     2723,
+     8031
+    ],
+    "gems": [
+     252,
+     1020
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 12,
+  "clr_pack_us": 2,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 9,
+  "clr_elk1_them": 36,
+  "clr_pack_them": 5,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_5",
+  "nn": "05",
+  "file": "05-55ebd965-b614-4457-bfbc-8c92bbcc47f4.zip",
+  "match": "55ebd965-b614-4457-bfbc-8c92bbcc47f4",
+  "map_sig": "6723af7c",
+  "map": "00eight",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 33,
+  "gems_them": 1005,
+  "rounds": 818,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 763,
+  "gold_them": 8021,
+  "deaths_us": 21,
+  "deaths_them": 2,
+  "gems_lost_us": 81,
+  "gems_lost_them": 11,
+  "fuel_capped": 5,
+  "fuel_turns": 4102,
+  "first_emblem_us": [
+   [
+    "heart",
+    359
+   ],
+   [
+    "marcella",
+    null
+   ],
+   [
+    "ryth",
+    null
+   ],
+   [
+    "vendetta",
+    571
+   ],
+   [
+    "vesper",
+    null
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    73
+   ],
+   [
+    "ryth",
+    225
+   ],
+   [
+    "tavi",
+    255
+   ],
+   [
+    "vendetta",
+    208
+   ],
+   [
+    "vesper",
+    107
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     40,
+     560
+    ],
+    "gems": [
+     11,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     80,
+     1296
+    ],
+    "gems": [
+     11,
+     96
+    ]
+   },
+   "300": {
+    "gold": [
+     120,
+     1877
+    ],
+    "gems": [
+     11,
+     115
+    ]
+   },
+   "end": {
+    "gold": [
+     763,
+     8021
+    ],
+    "gems": [
+     33,
+     1005
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 1,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 0,
+  "clr_elk1_them": 0,
+  "clr_pack_them": 16,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_6",
+  "nn": "01",
+  "file": "01-1da6d8fe-2243-4534-b13c-71435469c412.zip",
+  "match": "1da6d8fe-2243-4534-b13c-71435469c412",
+  "map_sig": "75fb531c",
+  "map": "00elkring",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 352,
+  "gems_them": 1034,
+  "rounds": 853,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 3085,
+  "gold_them": 7338,
+  "deaths_us": 18,
+  "deaths_them": 3,
+  "gems_lost_us": 154,
+  "gems_lost_them": 22,
+  "fuel_capped": 5,
+  "fuel_turns": 4273,
+  "first_emblem_us": [
+   [
+    "heart",
+    38
+   ],
+   [
+    "marcella",
+    508
+   ],
+   [
+    "ryth",
+    307
+   ],
+   [
+    "vendetta",
+    101
+   ],
+   [
+    "vesper",
+    null
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    576
+   ],
+   [
+    "ryth",
+    46
+   ],
+   [
+    "tavi",
+    206
+   ],
+   [
+    "vendetta",
+    132
+   ],
+   [
+    "vesper",
+    142
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     330,
+     563
+    ],
+    "gems": [
+     66,
+     66
+    ]
+   },
+   "200": {
+    "gold": [
+     704,
+     1329
+    ],
+    "gems": [
+     66,
+     88
+    ]
+   },
+   "300": {
+    "gold": [
+     1056,
+     1957
+    ],
+    "gems": [
+     154,
+     242
+    ]
+   },
+   "end": {
+    "gold": [
+     3085,
+     7338
+    ],
+    "gems": [
+     352,
+     1034
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 22,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 0,
+  "clr_elk1_them": 42,
+  "clr_pack_them": 0,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_6",
+  "nn": "02",
+  "file": "02-83c7a74a-1c09-4a99-bdcd-2cdac6cfce58.zip",
+  "match": "83c7a74a-1c09-4a99-bdcd-2cdac6cfce58",
+  "map_sig": "f61efc7b",
+  "map": "00expanse",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 794,
+  "gems_them": 1014,
+  "rounds": 1020,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 5558,
+  "gold_them": 8461,
+  "deaths_us": 4,
+  "deaths_them": 0,
+  "gems_lost_us": 48,
+  "gems_lost_them": 0,
+  "fuel_capped": 5,
+  "fuel_turns": 5111,
+  "first_emblem_us": [
+   [
+    "heart",
+    325
+   ],
+   [
+    "marcella",
+    219
+   ],
+   [
+    "ryth",
+    226
+   ],
+   [
+    "vendetta",
+    257
+   ],
+   [
+    "vesper",
+    352
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    133
+   ],
+   [
+    "ryth",
+    176
+   ],
+   [
+    "tavi",
+    237
+   ],
+   [
+    "vendetta",
+    199
+   ],
+   [
+    "vesper",
+    338
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     288,
+     250
+    ],
+    "gems": [
+     19,
+     34
+    ]
+   },
+   "200": {
+    "gold": [
+     507,
+     523
+    ],
+    "gems": [
+     27,
+     68
+    ]
+   },
+   "300": {
+    "gold": [
+     1189,
+     1143
+    ],
+    "gems": [
+     135,
+     121
+    ]
+   },
+   "end": {
+    "gold": [
+     5558,
+     8461
+    ],
+    "gems": [
+     794,
+     1014
+    ]
+   }
+  },
+  "clr_gold_only_us": 7,
+  "clr_elk1_us": 6,
+  "clr_pack_us": 12,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 28,
+  "clr_elk1_them": 13,
+  "clr_pack_them": 11,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_6",
+  "nn": "03",
+  "file": "03-a918c1e8-ce10-4959-84be-dcbe940937e9.zip",
+  "match": "a918c1e8-ce10-4959-84be-dcbe940937e9",
+  "map_sig": "80e37799",
+  "map": "00fragment",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 56,
+  "gems_them": 1006,
+  "rounds": 1448,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper"
+  ],
+  "draft_them": [
+   "Marcella",
+   "Vendetta",
+   "Tavi"
+  ],
+  "gold_us": 1627,
+  "gold_them": 9518,
+  "deaths_us": 19,
+  "deaths_them": 1,
+  "gems_lost_us": 32,
+  "gems_lost_them": 4,
+  "fuel_capped": 3,
+  "fuel_turns": 4355,
+  "first_emblem_us": [
+   [
+    "heart",
+    778
+   ],
+   [
+    "vendetta",
+    498
+   ],
+   [
+    "vesper",
+    null
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    42
+   ],
+   [
+    "tavi",
+    81
+   ],
+   [
+    "vendetta",
+    443
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     120,
+     302
+    ],
+    "gems": [
+     0,
+     26
+    ]
+   },
+   "200": {
+    "gold": [
+     240,
+     452
+    ],
+    "gems": [
+     0,
+     26
+    ]
+   },
+   "300": {
+    "gold": [
+     319,
+     654
+    ],
+    "gems": [
+     0,
+     78
+    ]
+   },
+   "end": {
+    "gold": [
+     1627,
+     9518
+    ],
+    "gems": [
+     56,
+     1006
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 0,
+  "clr_elk1_them": 34,
+  "clr_pack_them": 0,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_6",
+  "nn": "04",
+  "file": "04-1cbfa0d0-0f13-4489-ae15-590dd19062fe.zip",
+  "match": "1cbfa0d0-0f13-4489-ae15-590dd19062fe",
+  "map_sig": "c341f7bb",
+  "map": "",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 50,
+  "gems_them": 1004,
+  "rounds": 1046,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth"
+  ],
+  "draft_them": [
+   "Heart",
+   "Vesper",
+   "Marcella",
+   "Ryth"
+  ],
+  "gold_us": 912,
+  "gold_them": 4670,
+  "deaths_us": 19,
+  "deaths_them": 4,
+  "gems_lost_us": 128,
+  "gems_lost_them": 7,
+  "fuel_capped": 4,
+  "fuel_turns": 4195,
+  "first_emblem_us": [
+   [
+    "heart",
+    820
+   ],
+   [
+    "ryth",
+    null
+   ],
+   [
+    "vendetta",
+    557
+   ],
+   [
+    "vesper",
+    574
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "heart",
+    277
+   ],
+   [
+    "marcella",
+    296
+   ],
+   [
+    "ryth",
+    402
+   ],
+   [
+    "vesper",
+    622
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     86,
+     160
+    ],
+    "gems": [
+     11,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     379,
+     282
+    ],
+    "gems": [
+     11,
+     96
+    ]
+   },
+   "300": {
+    "gold": [
+     379,
+     684
+    ],
+    "gems": [
+     32,
+     121
+    ]
+   },
+   "end": {
+    "gold": [
+     912,
+     4670
+    ],
+    "gems": [
+     50,
+     1004
+    ]
+   }
+  },
+  "clr_gold_only_us": 2,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 1,
+  "clr_elk1_them": 6,
+  "clr_pack_them": 0,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_6",
+  "nn": "05",
+  "file": "05-c6d87fd9-5e9b-432b-8036-e7184c884c10.zip",
+  "match": "c6d87fd9-5e9b-432b-8036-e7184c884c10",
+  "map_sig": "b7f468e6",
+  "map": "",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 430,
+  "gems_them": 1006,
+  "rounds": 767,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 1048,
+  "gold_them": 3266,
+  "deaths_us": 14,
+  "deaths_them": 4,
+  "gems_lost_us": 14,
+  "gems_lost_them": 36,
+  "fuel_capped": 6,
+  "fuel_turns": 3847,
+  "first_emblem_us": [
+   [
+    "heart",
+    null
+   ],
+   [
+    "marcella",
+    470
+   ],
+   [
+    "ryth",
+    null
+   ],
+   [
+    "vendetta",
+    323
+   ],
+   [
+    "vesper",
+    341
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    146
+   ],
+   [
+    "ryth",
+    576
+   ],
+   [
+    "tavi",
+    685
+   ],
+   [
+    "vendetta",
+    335
+   ],
+   [
+    "vesper",
+    287
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     48,
+     239
+    ],
+    "gems": [
+     32,
+     71
+    ]
+   },
+   "200": {
+    "gold": [
+     216,
+     469
+    ],
+    "gems": [
+     100,
+     177
+    ]
+   },
+   "300": {
+    "gold": [
+     431,
+     588
+    ],
+    "gems": [
+     221,
+     177
+    ]
+   },
+   "end": {
+    "gold": [
+     1048,
+     3266
+    ],
+    "gems": [
+     430,
+     1006
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 2,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 0,
+  "clr_elk1_them": 14,
+  "clr_pack_them": 0,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_7",
+  "nn": "01",
+  "file": "01-988f87be-66b7-444d-aa80-63d39f4114e7.zip",
+  "match": "988f87be-66b7-444d-aa80-63d39f4114e7",
+  "map_sig": "4357d029",
+  "map": "",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 675,
+  "gems_them": 1012,
+  "rounds": 1271,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 3638,
+  "gold_them": 7169,
+  "deaths_us": 13,
+  "deaths_them": 3,
+  "gems_lost_us": 132,
+  "gems_lost_them": 132,
+  "fuel_capped": 7,
+  "fuel_turns": 6363,
+  "first_emblem_us": [
+   [
+    "heart",
+    175
+   ],
+   [
+    "marcella",
+    798
+   ],
+   [
+    "ryth",
+    644
+   ],
+   [
+    "vendetta",
+    405
+   ],
+   [
+    "vesper",
+    332
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    206
+   ],
+   [
+    "ryth",
+    267
+   ],
+   [
+    "tavi",
+    483
+   ],
+   [
+    "vendetta",
+    99
+   ],
+   [
+    "vesper",
+    204
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     80,
+     390
+    ],
+    "gems": [
+     15,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     240,
+     636
+    ],
+    "gems": [
+     30,
+     0
+    ]
+   },
+   "300": {
+    "gold": [
+     690,
+     1185
+    ],
+    "gems": [
+     45,
+     0
+    ]
+   },
+   "end": {
+    "gold": [
+     3638,
+     7169
+    ],
+    "gems": [
+     675,
+     1012
+    ]
+   }
+  },
+  "clr_gold_only_us": 1,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 5,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 7,
+  "clr_elk1_them": 8,
+  "clr_pack_them": 7,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_7",
+  "nn": "02",
+  "file": "02-93faf225-5207-4ab7-9b03-3a7dac3b3c11.zip",
+  "match": "93faf225-5207-4ab7-9b03-3a7dac3b3c11",
+  "map_sig": "4cc8546e",
+  "map": "00interlock",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 225,
+  "gems_them": 1016,
+  "rounds": 1077,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth"
+  ],
+  "draft_them": [
+   "Heart",
+   "Vesper",
+   "Marcella",
+   "Ryth"
+  ],
+  "gold_us": 2613,
+  "gold_them": 8488,
+  "deaths_us": 18,
+  "deaths_them": 2,
+  "gems_lost_us": 65,
+  "gems_lost_them": 4,
+  "fuel_capped": 4,
+  "fuel_turns": 4317,
+  "first_emblem_us": [
+   [
+    "heart",
+    266
+   ],
+   [
+    "ryth",
+    250
+   ],
+   [
+    "vendetta",
+    80
+   ],
+   [
+    "vesper",
+    260
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "heart",
+    89
+   ],
+   [
+    "marcella",
+    135
+   ],
+   [
+    "ryth",
+    226
+   ],
+   [
+    "vesper",
+    255
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     293,
+     433
+    ],
+    "gems": [
+     15,
+     10
+    ]
+   },
+   "200": {
+    "gold": [
+     533,
+     948
+    ],
+    "gems": [
+     15,
+     34
+    ]
+   },
+   "300": {
+    "gold": [
+     846,
+     1373
+    ],
+    "gems": [
+     45,
+     64
+    ]
+   },
+   "end": {
+    "gold": [
+     2613,
+     8488
+    ],
+    "gems": [
+     225,
+     1016
+    ]
+   }
+  },
+  "clr_gold_only_us": 2,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 2,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 17,
+  "clr_elk1_them": 0,
+  "clr_pack_them": 21,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_7",
+  "nn": "03",
+  "file": "03-36f39892-4bbe-40ab-8561-b093984d6a34.zip",
+  "match": "36f39892-4bbe-40ab-8561-b093984d6a34",
+  "map_sig": "03f6226f",
+  "map": "00lanes",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 819,
+  "gems_them": 1000,
+  "rounds": 1046,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 6286,
+  "gold_them": 6879,
+  "deaths_us": 3,
+  "deaths_them": 1,
+  "gems_lost_us": 4,
+  "gems_lost_them": 4,
+  "fuel_capped": 41,
+  "fuel_turns": 5242,
+  "first_emblem_us": [
+   [
+    "heart",
+    122
+   ],
+   [
+    "marcella",
+    334
+   ],
+   [
+    "ryth",
+    324
+   ],
+   [
+    "vendetta",
+    127
+   ],
+   [
+    "vesper",
+    376
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    241
+   ],
+   [
+    "ryth",
+    176
+   ],
+   [
+    "tavi",
+    169
+   ],
+   [
+    "vendetta",
+    161
+   ],
+   [
+    "vesper",
+    580
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     330,
+     152
+    ],
+    "gems": [
+     26,
+     33
+    ]
+   },
+   "200": {
+    "gold": [
+     566,
+     763
+    ],
+    "gems": [
+     107,
+     71
+    ]
+   },
+   "300": {
+    "gold": [
+     899,
+     1267
+    ],
+    "gems": [
+     148,
+     120
+    ]
+   },
+   "end": {
+    "gold": [
+     6286,
+     6879
+    ],
+    "gems": [
+     819,
+     1000
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 12,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 10,
+  "clr_elk1_them": 27,
+  "clr_pack_them": 0,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_7",
+  "nn": "04",
+  "file": "04-f380dfd6-efa3-4b6a-8e99-454a6ad89e95.zip",
+  "match": "f380dfd6-efa3-4b6a-8e99-454a6ad89e95",
+  "map_sig": "e7eb756c",
+  "map": "",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 238,
+  "gems_them": 1001,
+  "rounds": 724,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 1252,
+  "gold_them": 1907,
+  "deaths_us": 21,
+  "deaths_them": 15,
+  "gems_lost_us": 56,
+  "gems_lost_them": 77,
+  "fuel_capped": 6,
+  "fuel_turns": 3630,
+  "first_emblem_us": [
+   [
+    "heart",
+    null
+   ],
+   [
+    "marcella",
+    152
+   ],
+   [
+    "ryth",
+    null
+   ],
+   [
+    "vendetta",
+    678
+   ],
+   [
+    "vesper",
+    null
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    621
+   ],
+   [
+    "ryth",
+    null
+   ],
+   [
+    "tavi",
+    152
+   ],
+   [
+    "vendetta",
+    null
+   ],
+   [
+    "vesper",
+    254
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     200,
+     0
+    ],
+    "gems": [
+     21,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     284,
+     433
+    ],
+    "gems": [
+     140,
+     77
+    ]
+   },
+   "300": {
+    "gold": [
+     524,
+     636
+    ],
+    "gems": [
+     140,
+     238
+    ]
+   },
+   "end": {
+    "gold": [
+     1252,
+     1907
+    ],
+    "gems": [
+     238,
+     1001
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 0,
+  "clr_elk1_them": 0,
+  "clr_pack_them": 0,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_7",
+  "nn": "05",
+  "file": "05-b224774a-08f9-4ea3-b77e-dd37777b6242.zip",
+  "match": "b224774a-08f9-4ea3-b77e-dd37777b6242",
+  "map_sig": "1e78f2e8",
+  "map": "00monolith",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 727,
+  "gems_them": 1009,
+  "rounds": 1244,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 6913,
+  "gold_them": 10574,
+  "deaths_us": 12,
+  "deaths_them": 2,
+  "gems_lost_us": 4,
+  "gems_lost_them": 22,
+  "fuel_capped": 5,
+  "fuel_turns": 6229,
+  "first_emblem_us": [
+   [
+    "heart",
+    240
+   ],
+   [
+    "marcella",
+    123
+   ],
+   [
+    "ryth",
+    268
+   ],
+   [
+    "vendetta",
+    260
+   ],
+   [
+    "vesper",
+    200
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    125
+   ],
+   [
+    "ryth",
+    278
+   ],
+   [
+    "tavi",
+    212
+   ],
+   [
+    "vendetta",
+    89
+   ],
+   [
+    "vesper",
+    242
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     333,
+     410
+    ],
+    "gems": [
+     15,
+     11
+    ]
+   },
+   "200": {
+    "gold": [
+     988,
+     966
+    ],
+    "gems": [
+     71,
+     44
+    ]
+   },
+   "300": {
+    "gold": [
+     1296,
+     1560
+    ],
+    "gems": [
+     113,
+     126
+    ]
+   },
+   "end": {
+    "gold": [
+     6913,
+     10574
+    ],
+    "gems": [
+     727,
+     1009
+    ]
+   }
+  },
+  "clr_gold_only_us": 3,
+  "clr_elk1_us": 11,
+  "clr_pack_us": 0,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 27,
+  "clr_elk1_them": 16,
+  "clr_pack_them": 0,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_8",
+  "nn": "01",
+  "file": "01-ded1b3d6-767a-4894-9ca4-15910e09cc13.zip",
+  "match": "ded1b3d6-767a-4894-9ca4-15910e09cc13",
+  "map_sig": "7e47016a",
+  "map": "00packs",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 178,
+  "gems_them": 1024,
+  "rounds": 797,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper"
+  ],
+  "draft_them": [
+   "Marcella",
+   "Vendetta",
+   "Tavi"
+  ],
+  "gold_us": 2592,
+  "gold_them": 9156,
+  "deaths_us": 14,
+  "deaths_them": 1,
+  "gems_lost_us": 8,
+  "gems_lost_them": 28,
+  "fuel_capped": 3,
+  "fuel_turns": 2400,
+  "first_emblem_us": [
+   [
+    "heart",
+    350
+   ],
+   [
+    "vendetta",
+    48
+   ],
+   [
+    "vesper",
+    null
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    41
+   ],
+   [
+    "tavi",
+    218
+   ],
+   [
+    "vendetta",
+    189
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     240,
+     520
+    ],
+    "gems": [
+     16,
+     64
+    ]
+   },
+   "200": {
+    "gold": [
+     648,
+     1268
+    ],
+    "gems": [
+     32,
+     184
+    ]
+   },
+   "300": {
+    "gold": [
+     1056,
+     2064
+    ],
+    "gems": [
+     70,
+     272
+    ]
+   },
+   "end": {
+    "gold": [
+     2592,
+     9156
+    ],
+    "gems": [
+     178,
+     1024
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 1,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 0,
+  "clr_elk1_them": 0,
+  "clr_pack_them": 10,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_8",
+  "nn": "02",
+  "file": "02-a06569d7-cf8d-48c8-bce2-23b9f0824587.zip",
+  "match": "a06569d7-cf8d-48c8-bce2-23b9f0824587",
+  "map_sig": "422fb155",
+  "map": "00pilgrimage",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 401,
+  "gems_them": 1012,
+  "rounds": 1563,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 4191,
+  "gold_them": 10360,
+  "deaths_us": 11,
+  "deaths_them": 3,
+  "gems_lost_us": 0,
+  "gems_lost_them": 7,
+  "fuel_capped": 5,
+  "fuel_turns": 7825,
+  "first_emblem_us": [
+   [
+    "heart",
+    268
+   ],
+   [
+    "marcella",
+    154
+   ],
+   [
+    "ryth",
+    142
+   ],
+   [
+    "vendetta",
+    91
+   ],
+   [
+    "vesper",
+    null
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    292
+   ],
+   [
+    "ryth",
+    168
+   ],
+   [
+    "tavi",
+    354
+   ],
+   [
+    "vendetta",
+    131
+   ],
+   [
+    "vesper",
+    346
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     320,
+     230
+    ],
+    "gems": [
+     15,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     804,
+     650
+    ],
+    "gems": [
+     30,
+     0
+    ]
+   },
+   "300": {
+    "gold": [
+     1028,
+     1135
+    ],
+    "gems": [
+     45,
+     0
+    ]
+   },
+   "end": {
+    "gold": [
+     4191,
+     10360
+    ],
+    "gems": [
+     401,
+     1012
+    ]
+   }
+  },
+  "clr_gold_only_us": 16,
+  "clr_elk1_us": 2,
+  "clr_pack_us": 1,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 42,
+  "clr_elk1_them": 0,
+  "clr_pack_them": 9,
+  "clr_golem_them": 0,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_8",
+  "nn": "03",
+  "file": "03-601842be-bbef-410e-a419-21f661351f8b.zip",
+  "match": "601842be-bbef-410e-a419-21f661351f8b",
+  "map_sig": "f68b0dc6",
+  "map": "00quadrants",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 515,
+  "gems_them": 1020,
+  "rounds": 577,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 1396,
+  "gold_them": 2883,
+  "deaths_us": 9,
+  "deaths_them": 3,
+  "gems_lost_us": 8,
+  "gems_lost_them": 0,
+  "fuel_capped": 5,
+  "fuel_turns": 2896,
+  "first_emblem_us": [
+   [
+    "heart",
+    167
+   ],
+   [
+    "marcella",
+    235
+   ],
+   [
+    "ryth",
+    530
+   ],
+   [
+    "vendetta",
+    432
+   ],
+   [
+    "vesper",
+    531
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    280
+   ],
+   [
+    "ryth",
+    293
+   ],
+   [
+    "tavi",
+    209
+   ],
+   [
+    "vendetta",
+    409
+   ],
+   [
+    "vesper",
+    186
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     130,
+     136
+    ],
+    "gems": [
+     36,
+     36
+    ]
+   },
+   "200": {
+    "gold": [
+     260,
+     542
+    ],
+    "gems": [
+     72,
+     204
+    ]
+   },
+   "300": {
+    "gold": [
+     602,
+     1053
+    ],
+    "gems": [
+     165,
+     389
+    ]
+   },
+   "end": {
+    "gold": [
+     1396,
+     2883
+    ],
+    "gems": [
+     515,
+     1020
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 10,
+  "clr_pack_us": 0,
+  "clr_golem_us": 1,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 0,
+  "clr_elk1_them": 8,
+  "clr_pack_them": 0,
+  "clr_golem_them": 3,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_8",
+  "nn": "04",
+  "file": "04-133c5261-1841-4b02-b0b2-397d2d6564e5.zip",
+  "match": "133c5261-1841-4b02-b0b2-397d2d6564e5",
+  "map_sig": "9d76821a",
+  "map": "00reverse-spiral",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 649,
+  "gems_them": 712,
+  "rounds": 2000,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth"
+  ],
+  "draft_them": [
+   "Heart",
+   "Vesper",
+   "Marcella",
+   "Ryth"
+  ],
+  "gold_us": 4183,
+  "gold_them": 4532,
+  "deaths_us": 11,
+  "deaths_them": 19,
+  "gems_lost_us": 66,
+  "gems_lost_them": 258,
+  "fuel_capped": 4,
+  "fuel_turns": 8012,
+  "first_emblem_us": [
+   [
+    "heart",
+    1417
+   ],
+   [
+    "ryth",
+    null
+   ],
+   [
+    "vendetta",
+    827
+   ],
+   [
+    "vesper",
+    327
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "heart",
+    492
+   ],
+   [
+    "marcella",
+    875
+   ],
+   [
+    "ryth",
+    991
+   ],
+   [
+    "vesper",
+    null
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     100,
+     80
+    ],
+    "gems": [
+     15,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     233,
+     180
+    ],
+    "gems": [
+     36,
+     0
+    ]
+   },
+   "300": {
+    "gold": [
+     233,
+     180
+    ],
+    "gems": [
+     50,
+     0
+    ]
+   },
+   "end": {
+    "gold": [
+     4183,
+     4532
+    ],
+    "gems": [
+     649,
+     712
+    ]
+   }
+  },
+  "clr_gold_only_us": 0,
+  "clr_elk1_us": 0,
+  "clr_pack_us": 3,
+  "clr_golem_us": 0,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 0,
+  "clr_elk1_them": 0,
+  "clr_pack_them": 9,
+  "clr_golem_them": 1,
+  "clr_monolith_them": 0
+ },
+ {
+  "set": "r4_8",
+  "nn": "05",
+  "file": "05-e18872a3-39ab-4c30-9a9f-5698bf891a84.zip",
+  "match": "e18872a3-39ab-4c30-9a9f-5698bf891a84",
+  "map_sig": "758c4bf9",
+  "map": "",
+  "our_side": "B",
+  "result": "loss",
+  "gems_us": 971,
+  "gems_them": 1022,
+  "rounds": 1335,
+  "draft_us": [
+   "Heart",
+   "Vendetta",
+   "Vesper",
+   "Ryth",
+   "Marcella"
+  ],
+  "draft_them": [
+   "Vesper",
+   "Ryth",
+   "Vendetta",
+   "Tavi",
+   "Marcella"
+  ],
+  "gold_us": 3644,
+  "gold_them": 4089,
+  "deaths_us": 1,
+  "deaths_them": 6,
+  "gems_lost_us": 0,
+  "gems_lost_them": 64,
+  "fuel_capped": 23,
+  "fuel_turns": 6687,
+  "first_emblem_us": [
+   [
+    "heart",
+    376
+   ],
+   [
+    "marcella",
+    332
+   ],
+   [
+    "ryth",
+    552
+   ],
+   [
+    "vendetta",
+    397
+   ],
+   [
+    "vesper",
+    485
+   ]
+  ],
+  "first_emblem_them": [
+   [
+    "marcella",
+    981
+   ],
+   [
+    "ryth",
+    158
+   ],
+   [
+    "tavi",
+    1022
+   ],
+   [
+    "vendetta",
+    412
+   ],
+   [
+    "vesper",
+    939
+   ]
+  ],
+  "snap": {
+   "100": {
+    "gold": [
+     170,
+     163
+    ],
+    "gems": [
+     0,
+     0
+    ]
+   },
+   "200": {
+    "gold": [
+     340,
+     503
+    ],
+    "gems": [
+     21,
+     0
+    ]
+   },
+   "300": {
+    "gold": [
+     522,
+     503
+    ],
+    "gems": [
+     121,
+     0
+    ]
+   },
+   "end": {
+    "gold": [
+     3644,
+     4089
+    ],
+    "gems": [
+     971,
+     1022
+    ]
+   }
+  },
+  "clr_gold_only_us": 8,
+  "clr_elk1_us": 11,
+  "clr_pack_us": 0,
+  "clr_golem_us": 2,
+  "clr_monolith_us": 0,
+  "clr_gold_only_them": 4,
+  "clr_elk1_them": 16,
+  "clr_pack_them": 0,
+  "clr_golem_them": 6,
+  "clr_monolith_them": 0
+ }
+]

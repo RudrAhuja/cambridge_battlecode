@@ -1,0 +1,20 @@
+[
+  {
+    "command": "/home/priyanshu/.cache/cambc/wasi-sdk-33/bin/clang++ --target=wasm32-wasip1 --sysroot=/home/priyanshu/.cache/cambc/wasi-sdk-33/share/wasi-sysroot -DCAMBC_DEBUG -I\"/home/priyanshu/Battle Code/sdk/cpp\" -isystem /home/priyanshu/.cache/cambc/wasi-sdk-33/share/cmake/../../share/wasi-sysroot/include/wasm32-wasip1/eh/c++/v1 -O3 -DNDEBUG -std=c++20 -msimd128 -mbulk-memory -mbulk-memory-opt -fwasm-exceptions -mllvm -wasm-use-legacy-eh=false -o CMakeFiles/bot.dir/home/priyanshu/Battle_Code/bots/my-bot/src/bot.cpp.obj -c \"/home/priyanshu/Battle Code/bots/my-bot/src/bot.cpp\" --sysroot=\"/home/priyanshu/.cache/cambc/wasi-sdk-33/share/wasi-sysroot\" -isystem \"/home/priyanshu/.cache/cambc/wasi-sdk-33/share/wasi-sysroot/include/wasm32-wasip1/eh/c++/v1\"",
+    "directory": "/home/priyanshu/Battle Code/bots/my-bot/.cambc/build",
+    "file": "/home/priyanshu/Battle Code/bots/my-bot/src/bot.cpp",
+    "output": "CMakeFiles/bot.dir/home/priyanshu/Battle_Code/bots/my-bot/src/bot.cpp.obj"
+  },
+  {
+    "command": "/home/priyanshu/.cache/cambc/wasi-sdk-33/bin/clang++ --target=wasm32-wasip1 --sysroot=/home/priyanshu/.cache/cambc/wasi-sdk-33/share/wasi-sysroot -DCAMBC_DEBUG -I\"/home/priyanshu/Battle Code/sdk/cpp\" -isystem /home/priyanshu/.cache/cambc/wasi-sdk-33/share/cmake/../../share/wasi-sysroot/include/wasm32-wasip1/eh/c++/v1 -O3 -DNDEBUG -std=c++20 -msimd128 -mbulk-memory -mbulk-memory-opt -fwasm-exceptions -mllvm -wasm-use-legacy-eh=false -o CMakeFiles/bot.dir/home/priyanshu/Battle_Code/bots/my-bot/src/draft.cpp.obj -c \"/home/priyanshu/Battle Code/bots/my-bot/src/draft.cpp\" --sysroot=\"/home/priyanshu/.cache/cambc/wasi-sdk-33/share/wasi-sysroot\" -isystem \"/home/priyanshu/.cache/cambc/wasi-sdk-33/share/wasi-sysroot/include/wasm32-wasip1/eh/c++/v1\"",
+    "directory": "/home/priyanshu/Battle Code/bots/my-bot/.cambc/build",
+    "file": "/home/priyanshu/Battle Code/bots/my-bot/src/draft.cpp",
+    "output": "CMakeFiles/bot.dir/home/priyanshu/Battle_Code/bots/my-bot/src/draft.cpp.obj"
+  },
+  {
+    "command": "/home/priyanshu/.cache/cambc/wasi-sdk-33/bin/clang++ --target=wasm32-wasip1 --sysroot=/home/priyanshu/.cache/cambc/wasi-sdk-33/share/wasi-sysroot -DCAMBC_DEBUG -I\"/home/priyanshu/Battle Code/sdk/cpp\" -isystem /home/priyanshu/.cache/cambc/wasi-sdk-33/share/cmake/../../share/wasi-sysroot/include/wasm32-wasip1/eh/c++/v1 -O3 -DNDEBUG -std=c++20 -msimd128 -mbulk-memory -mbulk-memory-opt -fwasm-exceptions -mllvm -wasm-use-legacy-eh=false -o CMakeFiles/bot.dir/home/priyanshu/Battle_Code/bots/my-bot/src/main.cpp.obj -c \"/home/priyanshu/Battle Code/bots/my-bot/src/main.cpp\" --sysroot=\"/home/priyanshu/.cache/cambc/wasi-sdk-33/share/wasi-sysroot\" -isystem \"/home/priyanshu/.cache/cambc/wasi-sdk-33/share/wasi-sysroot/include/wasm32-wasip1/eh/c++/v1\"",
+    "directory": "/home/priyanshu/Battle Code/bots/my-bot/.cambc/build",
+    "file": "/home/priyanshu/Battle Code/bots/my-bot/src/main.cpp",
+    "output": "CMakeFiles/bot.dir/home/priyanshu/Battle_Code/bots/my-bot/src/main.cpp.obj"
+  }
+]
